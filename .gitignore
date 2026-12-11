@@ -1,0 +1,7 @@
+# Runtime storage & secrets
+/storage/data/*.json
+/storage/cache/*.json
+/storage/cache/*.tmp
+.env
+.DS_Store
+Thumbs.db
