@@ -1,2 +1,18 @@
-# KindRed-Web
-KindRed Minecraft Server Website — Clean PHP 8.2+ SSR, Blood Abyss Design &amp; Admin Control Panel
+# KindRed-Web — Blood Abyss Edition (PHP 8.2+ Clean Core)
+
+Чистый, написанный с нуля веб-портал Minecraft-проекта **KindRed** (`kindred.imba.land`) в эстетике **Blood Abyss** (глубокий красно-кровавый градиент, уходящий в непроглядную чёрную бездну `#000000`).
+
+## Ключевые возможности
+
+- **Ноль старого мусора:** чистая структура `app/`, `config/`, `resources/`, `storage/`, `public/`.
+- **Универсальный деплой:** работает на VPS (`DocumentRoot = /public`), на любом Shared-хостинге (из корня через `.htaccess`) и локально через встроенный PHP-сервер.
+- **Прямой TCP-пинг Minecraft:** встроенный Server List Ping (протокол 1.7+) с поддержкой DNS `SRV`, замером реальной задержки (мс), кэшированием и HTTPS-фоллбэком.
+- **Серверная локализация RU / EN:** без мигания текста на клиенте.
+- **Продуманная Админ-панель (`/admin`):** мастер первичной установки пароля (Bcrypt/Argon2), CSRF, защита от брутфорса, журнал аудита, управление анонсом, промокодом, привилегиями (Anarchy и Vanilla RPG), FAQ, мониторингами и экспортом JSON-бэкапа.
+
+## Локальный запуск
+
+```bash
+php -S localhost:8080 index.php
+```
+Откройте `http://localhost:8080` и `http://localhost:8080/admin`.
